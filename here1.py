@@ -6,7 +6,7 @@ for n in range(3):
 	for m in range(4):
 		list.append("burrito burrito burrito")
 		list.append("nachos nachos nachos")
-		list.append(AAAAAA)
+		list.append("AAAAAA")
 		print("no")
 
 	multiple_lists.append(list)
