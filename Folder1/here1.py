@@ -1,2 +1,5 @@
 print("1254")
 print("6456")
+print("376554")
+print("222")
+print("123")
